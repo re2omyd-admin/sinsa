@@ -4,8 +4,8 @@
 
 ## 주요 페이지
 - [신사점 메인 안내](https://sinsa.mydskin.co.kr/): 의료진, 진료과목, 오시는 길, 진료시간
-- [스킨보톡스 안내](https://sinsa.mydskin.co.kr/skin-botox.html): 스킨보톡스 시술 개념, 일반 보톡스와의 차이, 주의사항 FAQ. 스킨보톡스는 보툴리눔 톡신을 피부의 비교적 얕은 층에 소량씩 나누어 주입하는 시술 방식을 일컫는 말입니다.
-- [신사점 소식·자료실](https://sinsa.mydskin.co.kr/news.html): 최신 진료 안내 및 시술 정보
+- [스킨보톡스 안내](https://sinsa.mydskin.co.kr/skin-botox/): 스킨보톡스 시술 개념, 일반 보톡스와의 차이, 주의사항 FAQ. 스킨보톡스는 보툴리눔 톡신을 피부의 비교적 얕은 층에 소량씩 나누어 주입하는 시술 방식을 일컫는 말입니다.
+- [신사점 소식·자료실](https://sinsa.mydskin.co.kr/news/): 최신 진료 안내 및 시술 정보
 - [리투오(Re2O) 공식 안내](https://re2omyd.com/re2o.html): ECM 기반 스킨부스터 리투오 안내
 
 ## 의료진
